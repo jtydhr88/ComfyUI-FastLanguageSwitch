@@ -1,0 +1,15 @@
+[project]
+name = "ComfyUI-FastLanguageSwtich"
+description = "ComfyUI-FastLanguageSwitch is a ComfyUI plugin that allows users to quickly switch between different languages in the ComfyUI interface."
+version = "0.1.0"
+license = {file = "LICENSE"}
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/jtydhr88/ComfyUI-FastLanguageSwtich"
+#  Used by Comfy Registry https://comfyregistry.org
+[tool.comfy]
+PublisherId = "jtydhr88"
+DisplayName = "ComfyUI FastLanguageSwitch"
+Icon = ""
+includes = ['js']
